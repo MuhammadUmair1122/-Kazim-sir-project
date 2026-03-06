@@ -72,5 +72,5 @@ Improve output formatting
 
 ## ✍️ Author
 
-Mohammed Umair <br>
+Muhammed Umair <br>
 Beginner C++ Programmer
